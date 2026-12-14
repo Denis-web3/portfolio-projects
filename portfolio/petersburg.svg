@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 450" width="960" height="450" preserveAspectRatio="xMidYMid slice">
+<title>Белые ночи над Невой</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#3434ad"/><stop offset=".34" stop-color="#996cf8"/><stop offset=".65" stop-color="#fc98bd"/><stop offset="1" stop-color="#ffce96"/>
+</linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffe29a"/><stop offset="1" stop-color="#ff8d8a" stop-opacity="0"/></radialGradient>
+<linearGradient id="river" x2="0" y2="1"><stop stop-color="#f8a6ce"/><stop offset=".36" stop-color="#9272ee"/><stop offset="1" stop-color="#2928a6"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#fc896b"/><stop offset=".45" stop-color="#fff5a9"/><stop offset=".7" stop-color="#ffaf6d"/><stop offset="1" stop-color="#963989"/></linearGradient>
+<pattern id="windows" width="19" height="21" patternUnits="userSpaceOnUse"><path d="M5 5h6v10H5Z" fill="#ffcc9b"/></pattern>
+<g id="palace"><path d="M0 0h110v58H0Z" fill="currentColor"/><path d="M0 0h110l-10-10H11Z" fill="#534296"/><path d="M0 5h110v42H0Z" fill="url(#windows)"/><path d="M25 5 54-13 85 5Z" fill="#493785"/></g>
+<g id="leaf">
+<path d="M0 0 91-169 101-164 23 14Z" fill="#15154e"/>
+<path d="M12-1 35-20 27-32 48-47 41-58 61-74 55-84 73-99 68-109 83-122 79-129 93-144 90-149" stroke="#8363be" fill="none" stroke-width="3"/>
+<path d="M0 0 91-169" stroke="#ffca96" stroke-width="4"/>
+<path d="M-5-3 86-172" stroke="#fff9c6" stroke-width="4" stroke-dasharray="3 9"/>
+<circle cx="87" cy="-172" r="4" fill="#fff5a9"/>
+<path d="M-24 0H44L36 24H-17Z" fill="#131345"/>
+</g>
+<g id="lamp"><path d="M0 0v-31m-7 9 7 6 7-6" fill="none" stroke="#171745" stroke-width="3"/><g fill="#fff4b1"><circle cy="-33" r="4"/><circle cx="-7" cy="-23" r="3"/><circle cx="7" cy="-23" r="3"/></g></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H960V320H0Z"/>
+<circle cx="695" cy="210" r="240" fill="url(#glow)"/>
+<circle cx="695" cy="209" r="78" fill="#fff1bd"/>
+<path fill="#ffe1df" opacity=".65" d="M303 103 450 90l49 7 74 5ZM721 148l60-8 39 3 81 6ZM393 190l102-6 39-12 75 13 54 4Z"/>
+<path d="M550 76q8-1 14 5 6-10 15-10m203 7q8 0 11 5 4-6 11-7m34 34q6 0 9 4 3-5 9-6" stroke="#ebdcff" fill="none" stroke-width="3"/>
+<g color="#9562ac"><use xlink:href="#palace" x="0" y="238"/><use xlink:href="#palace" x="110" y="244"/><use xlink:href="#palace" x="218" y="230"/><use xlink:href="#palace" x="324" y="242"/><use xlink:href="#palace" x="432" y="250"/><use xlink:href="#palace" x="540" y="258"/><use xlink:href="#palace" x="641" y="255"/><use xlink:href="#palace" x="750" y="253"/><use xlink:href="#palace" x="860" y="235"/></g>
+<path d="M362 245h98v-14h-6v-36h-7q-2-29-33-36v-14h-6v14q-32 7-33 36h-7v36h-6Z" fill="#5c449a"/>
+<path d="M374 195q3-29 34-36v-14h6v14q30 6 33 36Z" fill="url(#gold)"/>
+<path d="M376 201v27m14-27v27m14-27v27m14-27v27m14-27v27m14-27v27" stroke="#ffa789" stroke-width="6"/>
+<path d="M654 278v-20h17v-34l8-5v-36l8-12-2-7 6-12v-14l5-8 6 8v14l6 12-3 7 8 12v36l8 5v34h16v20Z" fill="#633f88"/>
+<path d="M691 138 696 46l6 92Z" fill="#fff29d" stroke="#cd7b71" stroke-width="1.5"/>
+<path d="M680 181h32m-39 44h47m-37-22h26" stroke="#ffbe74" stroke-width="4"/>
+<circle cx="696" cy="192" r="6" fill="#fff1ab"/>
+<path d="M0 266 204 250 338 275 471 263 556 279 775 265 960 273V316H0Z" fill="#483986"/>
+<path fill="url(#river)" d="M0 303h960v147H0Z"/>
+<path d="M0 314h960M0 321h351m152 17h284m-439 23h340M125 390h308m-144 33h173m312-71h186" stroke="#c29cff" stroke-width="4"/>
+<path d="M642 309h104l-77 8 54 5-64 4 89 9-106 5 84 7-53 4 67 8-97 5 79 4-70 3 63 8-42 3 47 5-78 3 53 5-20 4 54 5-99 7 78 1-41 9 77 9-112-2 51-6-61-10 44-5-37-12 38-7-61-11 60-7-28-12 42-4-60-14 40-5-23-8 32-8Z" fill="#ffd9ae" opacity=".85"/>
+<path d="M0 276h572v38h-28q-63-45-148 0h-47q-82-47-167 0h-48Q62 279 0 313ZM809 276h151v38q-60-40-114 0h-37Z" fill="#181649"/>
+<path d="M0 277h572m237 0h151" stroke="#ffc077" stroke-width="5"/>
+<path d="M0 271h572m237 0h151" stroke="#fff3ba" stroke-width="4" stroke-dasharray="4 9"/>
+<use xlink:href="#leaf" transform="translate(567 278)"/><use xlink:href="#leaf" transform="translate(825 278) scale(-1 1)"/>
+<path d="M520 290h86l8 29H513Zm265 0h86l7 29h-99Z" fill="#272054"/>
+<use xlink:href="#lamp" x="155" y="270"/><use xlink:href="#lamp" x="352" y="270"/><use xlink:href="#lamp" x="517" y="270"/><use xlink:href="#lamp" x="873" y="270"/>
+<path fill="#23165b" opacity=".65" d="M512 321h115l-36 7 20 5-74 8 72 3-98 8 48-11-55-8 47-3Zm260 1h113l-61 7 55 5-102 5 63 5-82 6 35-12-15-6 34-5Z"/>
+<path d="M0 360h170l-96 12 170 6-228 19 328 13-168 19 179 21H0Zm960 18-68 5 52 6-147 12 88 8-136 17 211 9Z" fill="#231f81"/>
+</svg>
