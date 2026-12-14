@@ -83,3 +83,7 @@
 .active .steps-track,#process-title{margin-bottom:0}
 .journey{max-width:340px}
 }
+@media(prefers-reduced-motion:no-preference){
+  .process.active.near :is(.studio-window,.halo,.mock-photo img){will-change:transform}
+  .process.active.near :is(.pointer,.float-card,.handset){will-change:opacity,transform}
+}
